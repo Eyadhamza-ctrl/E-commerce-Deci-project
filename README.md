@@ -133,6 +133,7 @@ ecommerce-api/
 ├── app.js
 ├── package.json
 ├── README.md
+├── README.txt
 └── seed.js
 ```
 
